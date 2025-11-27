@@ -1,0 +1,31 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+/* Source file untuk scanning class Tailwind */
+@source "../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php";
+@source "../**/*.js";
+@source "../**/*.blade.php";
+
+/* Root variable (optional) */
+:root {
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/* Custom tambahan CSS kamu di bawah ini */
+body {
+  @apply font-sans bg-gray-100 text-gray-800;
+}
+
+.pagination {
+  @apply flex justify-center items-center gap-2 mt-4;
+}
+
+.pagination a {
+  @apply px-3 py-1 rounded-lg border border-gray-300 hover:bg-gray-200 transition;
+}
+
+.pagination .active {
+  @apply bg-blue-600 text-white border-blue-600;
+}
